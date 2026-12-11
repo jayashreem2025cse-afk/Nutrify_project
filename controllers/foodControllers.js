@@ -16,7 +16,7 @@ const Search=async(req,res)=>{
    try{
     let data= await foodModel.find({name:{$regex:userFood,$options:'i'}}) //shows matching results if chicken give all data with name chicken is displayed
     if(!data){
-        res.send(404).send({"message":"food item not found"})
+        res.status(404).send({"message":"food item not found"})
     }
     else{
         res.status(200).send(data)

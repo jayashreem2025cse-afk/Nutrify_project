@@ -5,6 +5,7 @@ const userModel=require('../models/userSchema');
 
 const Register=(req,res)=>{
    let userCred=req.body;
+   userCred.role = "user";
    try{
       bcrypt.hash(userCred.password,10,async(err,hpass)=>{
         if(hpass){

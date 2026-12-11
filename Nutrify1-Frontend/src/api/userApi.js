@@ -4,7 +4,7 @@ import axiosClient from './axiosClient';
  * POST /api/users/regsiter (exact backend path spelling)
  */
 export async function registerUser(payload) {
-  const response = await axiosClient.post('/api/users/regsiter', payload);
+  const response = await axiosClient.post('/api/users/register', payload);
   return response.data;
 }
 

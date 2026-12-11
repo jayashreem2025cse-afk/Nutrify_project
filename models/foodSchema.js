@@ -8,7 +8,7 @@ let foodSchema=mongoose.Schema({
     category:{
         type:String,
         required:[true,"category is required"],
-        enum:["Fruits","Indian Dishes","Grains","Nuts"]
+        enum:["Fruits","Vegetables","Indian Dishes","Grains","Nuts","Protein","Dairy"]
     },
     image:{
         type:String,
@@ -17,7 +17,7 @@ let foodSchema=mongoose.Schema({
     servingSize:{
         type:Number,
         required:[true,"serving size is required"],
-        default:"100"
+        default:100
     },
     servingUnit:{
         type:String,
