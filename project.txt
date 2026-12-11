@@ -1,0 +1,31 @@
+1.decide no of roles
+   user 
+   admin
+2.decide the routes for each user
+/register
+/login
+/track        -to track all food items eaten
+/track/date   -show me the food i have eaten on a specific day
+/foods        -to show all food items in db
+/foods/:name  -search for specific food item
+/addfood      -add the food data in my db
+/users        - to get all users in the response (admin can access this nd can see all the users)
+
+3.deciding the methods for each routes
+/register - post to store data
+/login    - post to validate a user
+/addfood  -post to add food items i have eaten
+/track    - get  to show me all the foods i have eaten till now
+/track/date-get to get data of eaten food on a date
+/foods    -get to see all the food items avilable in db
+/foods/:name- get to get a specific food item  
+
+
+4.deciding security
+-for register and login routes,we will use jwt authnetication
+-for all other routes,we will use the jwt token to validate the user
+
+5.deciding database collections
+ 1.users collection(to store the data)
+ 2.eatenfoods collection
+ 3.foods colection

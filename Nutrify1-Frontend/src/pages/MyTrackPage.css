@@ -1,0 +1,141 @@
+.track-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.track-split-card {
+  padding: 1.85rem;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.track-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.05rem;
+}
+
+.track-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem;
+}
+
+.track-preview-box {
+  padding: 1rem 1.1rem;
+  background: var(--bg-surface);
+}
+
+.preview-title {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 0.75rem;
+}
+
+.preview-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+}
+
+.preview-metrics div {
+  background: var(--bg-surface-warm);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 0.55rem 0.65rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.preview-metrics span {
+  font-size: 0.73rem;
+  color: var(--text-muted);
+}
+
+.preview-metrics strong {
+  font-size: 0.94rem;
+  color: var(--text-main);
+}
+
+.track-submit-btn {
+  width: 100%;
+  padding: 0.85rem 1.35rem;
+  margin-top: 0.25rem;
+}
+
+.track-visual-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.track-visual-img {
+  width: 100%;
+  max-width: 340px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 6px solid #ffffff;
+  box-shadow: var(--shadow-lg);
+}
+
+.track-food-caption {
+  width: 100%;
+  max-width: 340px;
+  padding: 0.9rem 1.1rem;
+  text-align: center;
+}
+
+.track-food-caption h3 {
+  margin: 0.45rem 0 0.2rem;
+  font-size: 1.05rem;
+}
+
+.track-food-caption p {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.no-foods-notice {
+  text-align: center;
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 860px) {
+  .track-split-card {
+    grid-template-columns: 1fr;
+    padding: 1.35rem;
+  }
+
+  .track-visual-section {
+    order: -1;
+  }
+
+  .track-visual-img {
+    max-width: 240px;
+  }
+}
+
+@media (max-width: 520px) {
+  .track-row-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .preview-metrics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

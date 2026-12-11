@@ -1,0 +1,60 @@
+:root {
+  /* Core warm organic palette inspired by Nutrify UI */
+  --bg-page: #fbf6ec;
+  --bg-cream-soft: #f6eedf;
+  --bg-surface: #ffffff;
+  --bg-surface-warm: #fffcf6;
+  --bg-pill: #f1e8d7;
+  --bg-pill-hover: #e8dcc6;
+
+  /* Primary earthy olive & sage greens */
+  --primary: #666e31;
+  --primary-hover: #555c27;
+  --primary-light: #e9edd9;
+  --sage: #a3b18a;
+  --sage-soft: #dfe6cf;
+
+  /* Macro & status accents */
+  --accent-peach: #e58a58;
+  --accent-peach-soft: #fae6d9;
+  --accent-gold: #eab949;
+  --accent-gold-soft: #fbf0d3;
+  --accent-blue: #6e9ec2;
+  --accent-blue-soft: #e2eff7;
+
+  /* Text hierarchy */
+  --text-main: #2b2723;
+  --text-secondary: #686158;
+  --text-muted: #938a7e;
+  --text-on-primary: #ffffff;
+
+  /* Borders & dividers */
+  --border-subtle: #ede3d2;
+  --border-input: #e2d6c3;
+  --border-focus: #666e31;
+
+  /* Feedback */
+  --danger: #c84b3e;
+  --danger-bg: #fdeceb;
+  --success: #3e7a47;
+  --success-bg: #e7f4e9;
+  --warning: #a86c14;
+  --warning-bg: #fdf2dc;
+
+  /* Shadows */
+  --shadow-xs: 0 2px 8px rgba(64, 52, 34, 0.04);
+  --shadow-sm: 0 6px 20px rgba(64, 52, 34, 0.06);
+  --shadow-md: 0 12px 32px rgba(64, 52, 34, 0.08);
+  --shadow-lg: 0 20px 44px rgba(64, 52, 34, 0.12);
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-script: 'Caveat', cursive;
+}
